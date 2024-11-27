@@ -54,7 +54,7 @@ Providers like `infinityfree.com` allow only this kind of hosting ie, only the c
 
 - If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting#1-server-side-rendering-not-applicable-for-mobile-apps) method. 
 
-- If you return JSON data from the server to the client, then you are following the [API]() method.
+- If you return JSON data from the server to the client, then you are following the [API](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting#2-using-apis-applicable-for-both-mobile-apps-and-websites) method.
 
 - Or you could be using a mix of the two.
 
@@ -87,7 +87,7 @@ You see the pattern right. Database on one machine, backend code on the other, g
 
 - If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting#1-server-side-rendering-not-applicable-for-mobile-apps) method. 
 
-- If you return JSON data from the server to the client, then you are following the [API]() method.
+- If you return JSON data from the server to the client, then you are following the [API](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting#2-using-apis-applicable-for-both-mobile-apps-and-websites) method.
 
 - Or you could be using a mix of the two.
 
