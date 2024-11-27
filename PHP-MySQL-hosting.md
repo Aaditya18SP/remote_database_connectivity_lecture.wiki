@@ -38,7 +38,7 @@ Steps:
 
 ***1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that is given. All answers to your problems are in this manual. [Manual Link](https://docs.webhostmost.com/)***
 
-***2. If you are still facing issues and want help, raise an issue in the `Issues` tab of this github repository [here]().***
+***2. If you are still facing issues and want help, raise an issue in the `Issues` tab of this github repository [here](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/issues).***
 
 ***
 
