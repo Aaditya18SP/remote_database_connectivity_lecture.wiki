@@ -48,4 +48,39 @@ So your database connect code looks like:
 
 `database` = `db_name`
 
-Providers like `infinityfree.com` allow only this kind of hosting ie, only the code that lives on the same machine as the database can access the database. However, `webhostmost.com` is more flexible in this matter, and allows external hosting. 
+Providers like `infinityfree.com` allow only this kind of hosting ie, only the code that lives on the same machine as the database can access the database. However, `webhostmost.com` is more flexible in this matter, and allows code living on other machines to access the database on its machine. 
+
+- If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering]() method. 
+
+- If you return JSON data from the server to the client, then you are following the [API]() method.
+
+- Or you could be using a mix of the two.
+
+
+![Same machine hosting image](https://raw.githubusercontent.com/Aaditya18SP/remote_database_connectivity_lecture/refs/heads/main/images/db_connect_localhost.png) 
+
+
+## Scenario 2: Database and Backend code reside on different machines.
+In this scenario, the database (could be MongoDB or MySQL) reside on one machine and the backend code (usually NodeJS but it can PHP as well) resides on a completely different machine. Both the machines can be provided by different hosting providers.
+
+An example to hammer it home:
+When you host `MongoDB` on a machine provided by `MongoAtlas`, say `Machine A` and you deploy the backend code using `Vercel` , which lives on a different machine , say `Machine B`. So in this scenario, the `Machine B` has to access `MongoDB` on `Machine A` and then return the fetched data or message to the client. 
+
+Hence, `Machine A` has to allow access to `Machine B`. This is done in `Network Access` tab in `MongoAtlas` by adding ip-address `0.0.0.0` as hosts.
+
+The same concept can be applied to `MySQL` and `NodeJS`. Consider that `NodeJS code` lives on `Machine B` provided by `render.com` and `MySQL` resides on `Machine A` provided by `webhostmost.com`. So, in order to access data stored in `Machine A` from `Machine B`, you need to allow access to `Machine B`. This is done by adding a user from the `manage users tab under SQL Database Manager` with access from any ip-address using the '%'(equivalent to giving 0.0.0.0 in MongoAtlas) in the hosts. Then give full-access to this user, for your database, and voila! You will be able to access the data in the `MySQL` database from `Machine A`. 
+
+The same concept again can be applied to `PHP` and `MySQL`, where `PHP` code lives on `Machine B` provided by `webhostmost.com` and `MySQL` lives on `Machine A` again provided by `webhostmost.com` (using two different accounts for webhostmost.com). The rest is the same as above, where you create a user, with access from any ip-address using '%' (equivalent to giving 0.0.0.0 in MongoAtlas) in the hosts, and then giving full access to this user, for you database.
+
+You see the pattern right. Database on one machine, backend code on the other, give access of the database to the backend code, by allowing access from any ip-addresss and your code works!!. And this can concept can be extended to Flask (python framework) + MySQL, Flask+MongoDB, PHP+MongoDB, Java(spring boot) + MySQL, SpringBoot+MongoDB, and any possible language that you want. 
+
+- If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering]() method. 
+
+- If you return JSON data from the server to the client, then you are following the [API]() method.
+
+- Or you could be using a mix of the two.
+
+***Note: Please check the documentation of the specific platform like MongoAtlas or Webhostmost on how to allow access from any ip-address and allow access from specific ip address*** 
+
+
+![separate machines image](https://raw.githubusercontent.com/Aaditya18SP/remote_database_connectivity_lecture/refs/heads/main/images/external_db_connect.png) 
