@@ -14,7 +14,7 @@ So with that in mind, lets get into it. :))
 
 
 ## GO TO
-1. [The general concept of hosting](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting)
-2. [Hosting PHP+MySQL](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/PHP-MySQL-hosting)
-2. [Hosting NodeJS+MongoDB](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/Hosting-Nodejs-And-MongoDB)
+1. [The general concept of hosting](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/B.-The-general-concept-of-hosting)
+2. [Hosting PHP+MySQL](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/C.-PHP-MySQL-hosting)
+2. [Hosting NodeJS+MongoDB](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/D.-Hosting-Nodejs-And-MongoDB)
 
