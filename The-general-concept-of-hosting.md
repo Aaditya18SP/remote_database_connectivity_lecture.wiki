@@ -26,8 +26,10 @@ _**NOTE: When you use PHP and AJAX, you are basically using a hybrid approach wh
 
 _**This can be done in other technologies as well. The concept remains the same.**_
 
+***
 
-## Hosting
+
+# Hosting
 Various scenarios can occur when you try to host depending on the restrictions imposed by the hosting provider and various other constraints and issues that can occur.
 Eg: 
 - When creating a free account on `webhostmost.com`, `SMTP` service is disabled. So if you want to send emails, you will have to use a different platform to do so.
