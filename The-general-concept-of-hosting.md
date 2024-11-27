@@ -52,7 +52,7 @@ So your database connect code looks like:
 
 Providers like `infinityfree.com` allow only this kind of hosting ie, only the code that lives on the same machine as the database can access the database. However, `webhostmost.com` is more flexible in this matter, and allows code living on other machines to access the database on its machine. 
 
-- If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering]() method. 
+- If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting#1-server-side-rendering-not-applicable-for-mobile-apps) method. 
 
 - If you return JSON data from the server to the client, then you are following the [API]() method.
 
@@ -85,7 +85,7 @@ The database connection credentials is the same as above.
 
 You see the pattern right. Database on one machine, backend code on the other, give access of the database to the backend code, by allowing access from any ip-addresss and your code works!!. And this can concept can be extended to Flask (python framework) + MySQL, Flask+MongoDB, PHP+MongoDB, Java(spring boot) + MySQL, SpringBoot+MongoDB, and any possible language that you want. 
 
-- If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering]() method. 
+- If you return HTML, CSS, JS from the server, then you are following the [Server-side rendering](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/wiki/The-general-concept-of-hosting#1-server-side-rendering-not-applicable-for-mobile-apps) method. 
 
 - If you return JSON data from the server to the client, then you are following the [API]() method.
 
