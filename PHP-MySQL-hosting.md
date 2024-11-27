@@ -3,10 +3,11 @@ This can be done on 2 platforms:
 1. [webhostmost.com](https://webhostmost.com/)
 1. [infinityfree.com](https://www.infinityfree.com/)
 
+Assuming that you have a working project on your local machine and that you have a`.sql` file for your database and a `.zip` file for your `PHP` files. If you don't have the `.sql` file, use the export option from `phpmyadmin`. Then follow the steps below.
+
+
 ## 1. Webhostmost
-Assuming that you have a working project on your local machine and that you have a`.sql` file for your database and a `.zip` file for your `PHP` files. If you don't have the `.sql` file, use the export option from `phpmyadmin`. Then follow the steps below. 
-
-
+ 
 Steps:
 1. Signup and create a account. 
 - No need to mention actual details.
@@ -26,11 +27,24 @@ Steps:
 11. In the url, type `yourdomain.freewebhostmost.com/extracted_folder_name/home_page_name.php`. You should see your website. Use it and check whether everything is working fine.
 - if your home page is named 'index.php' then no need to enter the 'home_page_name.php'. It will automatically display the home page.
 
+
+### Known issues
+1. Problem: No such website/ Cannot access
+- Solution: Enter ***http*** instead of ***https***
+- check whether you are getting any response when you enter `yourdomain.freewebhostmost.com` in the url. If you are getting that "everything works fine" and a webpage, then you need to check your code. Else, you need to wait less than 48 hours in order for the DNS records to update themselves.
+
+
 ***Note:***
 
 ***1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that is given. All answers to your problems are in this manual. [Manual Link](https://docs.webhostmost.com/)***
 
 ***2. If you are still facing issues and want help, raise an issue in the `Issues` tab of this github repository [here]().***
 
+***
+
+# Infinity Free
+
+Steps:
+1. Create an account.
 
 
