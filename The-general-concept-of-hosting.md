@@ -48,7 +48,7 @@ So your database connect code looks like:
 
 `password` = `xyz`
 
-`database` = `db_name`
+`database` = `your_db_name`
 
 Providers like `infinityfree.com` allow only this kind of hosting ie, only the code that lives on the same machine as the database can access the database. However, `webhostmost.com` is more flexible in this matter, and allows code living on other machines to access the database on its machine. 
 
@@ -72,7 +72,16 @@ Hence, `Machine A` has to allow access to `Machine B`. This is done in `Network 
 
 The same concept can be applied to `MySQL` and `NodeJS`. Consider that `NodeJS code` lives on `Machine B` provided by `render.com` and `MySQL` resides on `Machine A` provided by `webhostmost.com`. So, in order to access data stored in `Machine A` from `Machine B`, you need to allow access to `Machine B`. This is done by adding a user from the `manage users tab under SQL Database Manager` with access from any ip-address using the '%'(equivalent to giving 0.0.0.0 in MongoAtlas) in the hosts. Then give full-access to this user, for your database, and voila! You will be able to access the data in the `MySQL` database from `Machine A`. 
 
-The same concept again can be applied to `PHP` and `MySQL`, where `PHP` code lives on `Machine B` provided by `webhostmost.com` and `MySQL` lives on `Machine A` again provided by `webhostmost.com` (using two different accounts for webhostmost.com). The rest is the same as above, where you create a user, with access from any ip-address using '%' (equivalent to giving 0.0.0.0 in MongoAtlas) in the hosts, and then giving full access to this user, for you database.
+Here the database connection credentials become:
+
+'host': `provided by Machine A` (for webhostmost its `server3.webhostmost.com` - may be different for you, please cross-check)
+`username`: `new_added_user`
+`password`: `password_for_new_user`
+`database_name`: `your_db_name`
+
+The same concept again can be applied to `PHP` and `MySQL`, where `PHP` code lives on `Machine B` provided by `webhostmost.com` and `MySQL` lives on `Machine A` again provided by `webhostmost.com` (using two different accounts for webhostmost.com). The rest is the same as above, where you create a user, with access from any ip-address using '%' (equivalent to giving 0.0.0.0 in MongoAtlas) in the hosts, and then giving full access to this user, for you database. 
+
+The database connection credentials is the same as above.
 
 You see the pattern right. Database on one machine, backend code on the other, give access of the database to the backend code, by allowing access from any ip-addresss and your code works!!. And this can concept can be extended to Flask (python framework) + MySQL, Flask+MongoDB, PHP+MongoDB, Java(spring boot) + MySQL, SpringBoot+MongoDB, and any possible language that you want. 
 
