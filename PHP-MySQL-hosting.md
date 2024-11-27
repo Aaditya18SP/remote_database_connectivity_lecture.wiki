@@ -33,18 +33,30 @@ Steps:
 - Solution: Enter ***http*** instead of ***https***
 - check whether you are getting any response when you enter `yourdomain.freewebhostmost.com` in the url. If you are getting that "everything works fine" and a webpage, then you need to check your code. Else, you need to wait less than 48 hours in order for the DNS records to update themselves.
 
-
-***Note:***
-
-***1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that is given. All answers to your problems are in this manual. [Manual Link](https://docs.webhostmost.com/)***
-
-***2. If you are still facing issues and want help, raise an issue in the `Issues` tab of this github repository [here](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/issues).***
-
 ***
+
 
 # Infinity Free
 
 Steps:
-1. Create an account.
+1. Create an account. Login.
+2. Go to `control panel`-> `database manager`. Then create a new database. Go back.
+3. Go to `phpmyadmin` -> import your `.sql` file. 
+4. On your control panel again, go to `File manager`. Upload your `.zip` file inside the `ht_docs` folder and extract it.
+5. Change the database connection credentials. 
+6. Check whether everything is working.
 
+***
+
+## Want more help?
+
+1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that comes with the problem. All answers to your problems are in the manual. 
+- [Webhostmost Manual Link](https://docs.webhostmost.com/)
+- [Infinity free]()
+
+2. More resources
+- [Infinity free Youtube video]()
+- You will find videos for webhostmost.com along with their documentation.
+
+3. If you are still facing issues and want help, raise an issue in the `Issues` tab of this github repository [here](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/issues).
 
