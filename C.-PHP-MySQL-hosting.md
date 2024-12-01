@@ -6,7 +6,7 @@ This can be done on 2 platforms:
 Assuming that you have a working project on your local machine and that you have a`.sql` file for your database and a `.zip` file for your `PHP` files. If you don't have the `.sql` file, use the export option from `phpmyadmin`. Then follow the steps below.
 
 
-# 1. Webhostmost
+## 1. Webhostmost
  
 Steps:
 1. Signup and create a account. 
@@ -36,7 +36,7 @@ Steps:
 ***
 
 
-# 2. Infinity Free
+## 2. Infinity Free
 
 _*Less preferred method due to common issues faced when uploading website files_
 
