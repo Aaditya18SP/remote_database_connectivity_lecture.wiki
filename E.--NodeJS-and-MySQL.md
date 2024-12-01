@@ -65,6 +65,9 @@ B. **On Render.com**
 - Or you can use Postman or any other API client. 
 - You can see the results on the frontend as well.
 
+# Note
+1. This can be generalized to any technology that you want to deploy along with MySQL.
+
 # Want more help?
 
 1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that comes with the platform. All answers to your problems are in the manual. 
