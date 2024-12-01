@@ -6,7 +6,7 @@ This can be done on 2 platforms:
 Assuming that you have a working project on your local machine and that you have a`.sql` file for your database and a `.zip` file for your `PHP` files. If you don't have the `.sql` file, use the export option from `phpmyadmin`. Then follow the steps below.
 
 
-## 1. Webhostmost
+# 1. Webhostmost
  
 Steps:
 1. Signup and create a account. 
@@ -38,24 +38,31 @@ Steps:
 
 # 2. Infinity Free
 
+*Less preferred method due to common issues faced when uploading websites*
+
 Steps:
-1. Create an account. Login.
-2. Go to `control panel`-> `database manager`. Then create a new database. Go back.
-3. Go to `phpmyadmin` -> import your `.sql` file. 
-4. On your control panel again, go to `File manager`. Upload your `.zip` file inside the `ht_docs` folder and extract it.
-5. Change the database connection credentials. 
-6. Check whether everything is working.
+1. Create an account. Login. 
+2. Then start to create an free hosting account->Choose a subdomain->create.
+3. Create SSL certificate for your website
+- Click on `Free SSL certificate` tab -> enter your domain -> click on `set up cname records` -> wait for a few hours -> when the status is ready, generate the certificate -> then after some time the ssl certificate will be valid. SSL certificate is important for accessing the website via HTTPS.  
+4. Create a new database and import data.
+- Go to `control panel`-> `MySQL databases` ->enter a name -> create
+- To import data into the database. Go to `phpmyadmin` -> import your `.sql` file. 
+5. Upload your website files. 
+- On your control panel again, go to `File manager`. Upload your `.zip` file inside the `ht_docs` folder and extract it.
+6. Change the database connection credentials. Refer the control panel for the credentials.
+7. Check whether everything is working.
+8. If you just created your account, wait for approx 72 hours to be able to see your website.
 
 ***
 
 ## Want more help?
 
 1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that comes with the problem. All answers to your problems are in the manual. 
-- [Webhostmost Manual Link](https://docs.webhostmost.com/)
-- [Infinity free]()
+- [Webhostmost Documentation Link](https://docs.webhostmost.com/)
 
 2. More resources
-- [Infinity free Youtube video]()
+- [Infinity free creating account and setting up SSL certificates. View the first 7 mins](https://www.youtube.com/watch?v=GY0LWTXeZ78)
 - You will find videos for webhostmost.com along with their documentation.
 
 3. If you are still facing issues and want help, raise an issue in the `Issues` tab of this github repository [here](https://github.com/Aaditya18SP/remote_database_connectivity_lecture/issues).
