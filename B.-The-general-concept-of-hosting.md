@@ -13,7 +13,7 @@ Eg: You visit a travel booking website and search for *Bali*. Hence, this reques
 So here the entire page reloads and the information is updated. 
 
 
-### 2. Using APIs (Applicable for both mobile apps and websites)
+## 2. Using APIs (Applicable for both mobile apps and websites)
 Another way the front-end and back-end can talk to each other is via APIs. So what happens here is that, the frontend has the HTML, CSS and JS files but the data is missing in it or you want to update the information.
 
 Hence, instead of entire HTML,CSS and JS files being sent by the server, the server only sends JSON data, which the frontend uses and then updates the information on the webpage. 
