@@ -56,7 +56,7 @@ Steps:
 
 ***
 
-## Want more help?
+# Want more help?
 
 1. Refer the docs for any additional issues. Remember RTFM (Read the Friendly manual) that comes with the problem. All answers to your problems are in the manual. 
 - [Webhostmost Documentation Link](https://docs.webhostmost.com/)
