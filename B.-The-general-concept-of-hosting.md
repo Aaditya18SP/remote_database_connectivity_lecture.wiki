@@ -1,10 +1,10 @@
 
-## The Front-end to Back-end connection basics
+# The Front-end to Back-end connection basics
 There are 2 major ways you can connect you front-end and back-end in your project:-
 1. Using server side rendering(SSR)
 2. Using APIs.
 
-### 1. Server Side Rendering (Not applicable for mobile apps)
+## 1. Server Side Rendering (Not applicable for mobile apps)
 This basically means that you request a webpage from the server, the server builds the webpage and returns the HTML, CSS and JS files. Sounds like how PHP works,doesn't it? 
 
 Well, this can also be done using NodeJs and ExpressJS (namely using `.ejs` files). The concept is the same, the only thing that differs is the language.
