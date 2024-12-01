@@ -36,7 +36,7 @@ Steps:
 ***
 
 
-# Infinity Free
+# 2. Infinity Free
 
 Steps:
 1. Create an account. Login.
