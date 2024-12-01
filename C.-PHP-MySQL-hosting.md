@@ -38,7 +38,7 @@ Steps:
 
 # 2. Infinity Free
 
-*Less preferred method due to common issues faced when uploading websites*
+_*Less preferred method due to common issues faced when uploading website files_
 
 Steps:
 1. Create an account. Login. 
